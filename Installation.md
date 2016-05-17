@@ -76,7 +76,7 @@ Remember: If you want to use the Redmine RE plug-in, you need to
 activate the plug-in by ticking the "requirements" modules box at the
 project configuration page.
 
-![](http://redmine-re.korem.de/attachments/download/1/redmine_re.jpg)
+![](http://www.korem.de/activate-redmine-re.jpg)
 
 If Something Went Rrong
 -----------------------
