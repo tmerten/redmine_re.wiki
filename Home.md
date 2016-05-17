@@ -14,4 +14,4 @@ Furthermore, the Plugin is tightly integrated in into Redmine. Relations between
 Installation Instructions
 -------------------------
 
-Install Redmine RE according to [these installation instructions](installation)
+Install Redmine RE according to [these installation instructions](installation).
