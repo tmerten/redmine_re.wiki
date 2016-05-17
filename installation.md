@@ -21,8 +21,8 @@ Install the plug-in
 
 BACKUP YOUR DATABASE! REALLY, DO IT NOW.
 
-Goto the directory **/<redmine_root>/plugins/** and extract one of the bundled releases [**in our GitHub release
-page**](https://github.com/tmerten/redmine_re/releases) . Please note, that each release is tied to a certain Redmine version range.
+Goto the directory `/<redmine_root>/plugins/` and extract one of the bundled releases [in our GitHub release
+page](https://github.com/tmerten/redmine_re/releases). Please note, that each release is tied to a certain Redmine version range.
 
 Or to get the newest plugin version execute the following command:
 
@@ -35,7 +35,7 @@ Now
 
 ### Install plugin in Redmine
 
-Goto **/<redmine_root>/** and execute the following commands:
+Goto `/<redmine_root>/` and execute the following commands:
 
         bundle install
 
